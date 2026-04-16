@@ -1,5 +1,5 @@
 ---
-name: intl-skill-quality-checker
+name: skill-quality-checker
 description: >
   Skill 质量检测工具。对已安装的 skills 进行自动化质量评估，按5个维度打分
   （问题-方案匹配度、完成度、容错性、Description精度、Token效率），输出评分报告和改进建议。
